@@ -8,9 +8,9 @@
 ---
 
 ### 🚀 Sobre mí
-- 🔭 Ahora mismo trabajo en: **[tu proyecto actual]**
-- 🌱 Estoy aprendiendo: **[lo que sea]**
-- 📫 Contacto: **[tu email o LinkedIn]**
+- 🔭 Ahora mismo trabajo en: **[InnotuProject](https://github.com/terremoto1/InnotuProject)**
+- 🌱 Estoy aprendiendo: 
+- 📫 Contacto: ainhoacaro@outlook.com | https://www.linkedin.com/in/ainhoa-caro/
 
 ### 🛠️ Tecnologías
 
@@ -27,4 +27,4 @@
 
 ### 📌 Proyectos destacados
 - **[IparGymBACK](https://github.com/terremoto1/IparGymBACK)**: backend de una app de gestión de gimnasio (Java)
-- **[InnotuProject](https://github.com/terremoto1/InnotuProject)**: [una línea sobre qué es] (C#)
+- **[InnotuProject](https://github.com/terremoto1/InnotuProject)**:
